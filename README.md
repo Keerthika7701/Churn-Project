@@ -18,5 +18,5 @@ y = iranian_churn.data.targets
 print(iranian_churn.metadata) 
   
 # variable information 
-print(iranian_churn.variables) 
+print(iranian_churn.variables) ![alt text](image.png)
 ```
